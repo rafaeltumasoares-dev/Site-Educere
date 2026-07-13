@@ -1,0 +1,124 @@
+body{
+    margin: 0;
+}
+.menu{
+    display: flex;
+    gap: 40px;
+    color: white;
+}
+.menu h2{
+    margin: 0;
+    cursor: pointer;
+}
+.cabeca{
+    background-color: #024180;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 40px;
+}
+.logo{
+    height: 200px;
+    width: 200px;
+    cursor: pointer;
+}
+.meio{
+    height: 800px;
+    background:
+        linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.70)),
+        url("https://pr.agenciasebrae.com.br/wp-content/uploads/sites/16/2022/08/WhatsApp-Image-2022-08-30-at-07.18.07.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;    
+    color: white;
+    text-align: center;
+}
+.iniciotec{
+    font-size: 70px;
+    max-width: 1200px;
+    text-align: center;
+}
+.fundedu{
+    color: rgb(255, 255, 255);
+    font-size: 35px;
+    max-width: 1444px;
+    text-align: center;
+    line-height: 1.5;
+}
+.fim{
+    background-color: #024180;
+    display: flex;
+    gap: 40px;
+    width: 100%;
+}
+.incu, .initec, .mante{
+    color: white;
+    height: 300px;
+    width: 33.33%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.fim h1{
+    cursor: pointer;
+}
+.incu{
+    background:
+        linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.70)),
+        url("https://static.vecteezy.com/ti/fotos-gratis/p2/15249668-grupo-concentrado-de-pessoas-trabalhando-em-novo-projeto-no-escritorio-foto.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.initec{
+    background:
+        linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.70)),
+        url("https://static.vecteezy.com/ti/fotos-gratis/p1/71518592-pessoa-trabalhando-em-computador-portatil-computador-analisando-dados-e-digital-informacao-moderno-escritorio-ambiente-de-trabalho-conceito-do-tecnologia-e-progresso-foto.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.mante{
+    background:
+        linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.70)),
+        url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJnz9zKYubdGS5LD5U98QSeoJeZSoA7PiaI3oosBAGvWs2OrAICwclngxA&s=10");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat; 
+}
+.coisa{
+    background-color: #024180;
+    height: 50px;
+    width: 100%;
+}
+.final{
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px 50px;
+}
+.logofinal{
+    height: 150px;
+}
+.info{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    color: white;
+}
+.info h2{
+    margin: 0;
+    font-size: 30px;
+    font-weight: normal;
+}
+.coisafi{
+    background-color: #024180;
+    height: 50px;
+    width: 100%;
+}
